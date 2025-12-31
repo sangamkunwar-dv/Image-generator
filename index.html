@@ -1,15 +1,57 @@
 <!DOCTYPE html>
-<!-- Coding By CodingNepal - youtube.com/@codingnepal -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AI Image Generator | CodingNepal</title>
-    <!-- Font Awesome for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <title>AI Image Generator | SangamKunwar</title>
+
+    <!-- Google Search Console Verification -->
+    <meta
+      name="google-site-verification"
+      content="DW6YyHMVTg44o0i4eoEbLOzrEWQY7qvPRVDfpV6OO94"
+    />
+
+    <!-- Google Tag Manager -->
+    <script>
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-TPPJX4QL');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4DPGETWVEV"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-4DPGETWVEV');
+    </script>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-TPPJX4QL"
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden"
+      ></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
     <div class="container">
       <!-- Header -->
       <header class="header">
@@ -23,16 +65,22 @@
           <i class="fa-solid fa-moon"></i>
         </button>
       </header>
+
       <div class="main-content">
         <form action="#" class="prompt-form">
-          <!-- Prompt Textarea Container -->
           <div class="prompt-container">
-            <textarea class="prompt-input" placeholder="Describe your imagination in detail..." spellcheck="false" autofocus required></textarea>
+            <textarea
+              class="prompt-input"
+              placeholder="Describe your imagination in detail..."
+              spellcheck="false"
+              autofocus
+              required
+            ></textarea>
             <button type="button" class="prompt-btn" title="Get Random Prompt">
               <i class="fa-solid fa-dice"></i>
             </button>
           </div>
-          <!-- Prompt Actions / Buttons -->
+
           <div class="prompt-actions">
             <div class="select-wrapper">
               <select class="custom-select" id="model-select" required>
@@ -44,6 +92,7 @@
                 <option value="stabilityai/stable-diffusion-3-medium-diffusers">Stable Diffusion 3</option>
               </select>
             </div>
+
             <div class="select-wrapper">
               <select class="custom-select" id="count-select" required>
                 <option value="" selected disabled>Image Count</option>
@@ -53,6 +102,7 @@
                 <option value="4">4 Images</option>
               </select>
             </div>
+
             <div class="select-wrapper">
               <select class="custom-select" id="ratio-select" required>
                 <option value="" selected disabled>Aspect Ratio</option>
@@ -61,16 +111,18 @@
                 <option value="9/16">Portrait (9:16)</option>
               </select>
             </div>
+
             <button type="submit" class="generate-btn">
               <i class="fa-solid fa-wand-sparkles"></i>
               Generate
             </button>
           </div>
         </form>
-        <!-- Result Gallery Grid -->
+
         <div class="gallery-grid"></div>
       </div>
     </div>
+
     <script src="script.js"></script>
   </body>
 </html>
